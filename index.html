@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Darling</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #FFB6D9 0%, #FFC0CB 50%, #FFD4E5 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 4em;
+            color: #FF69B4;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .message {
+            font-size: 1.2em;
+            color: #333;
+            line-height: 1.8;
+            margin: 30px 0;
+            font-style: italic;
+        }
+
+        .note {
+            font-size: 1em;
+            color: #555;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding: 20px;
+            background: #FFF0F5;
+            border-left: 4px solid #FF69B4;
+            text-align: left;
+            border-radius: 8px;
+        }
+
+        /* Floating elements animation */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px) translateX(0px);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(-30px) translateX(20px);
+            }
+        }
+
+        @keyframes sway {
+            0%, 100% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(5deg);
+            }
+            75% {
+                transform: rotate(-5deg);
+            }
+        }
+
+        .floating {
+            position: fixed;
+            font-size: 2.5em;
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        .floating:nth-child(1) {
+            animation: float 6s infinite ease-in-out;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating:nth-child(2) {
+            animation: float 7s infinite ease-in-out;
+            left: 20%;
+            animation-delay: 1s;
+        }
+
+        .floating:nth-child(3) {
+            animation: float 8s infinite ease-in-out;
+            left: 30%;
+            animation-delay: 2s;
+        }
+
+        .floating:nth-child(4) {
+            animation: float 7s infinite ease-in-out;
+            left: 40%;
+            animation-delay: 0.5s;
+        }
+
+        .floating:nth-child(5) {
+            animation: float 9s infinite ease-in-out;
+            left: 50%;
+            animation-delay: 1.5s;
+        }
+
+        .floating:nth-child(6) {
+            animation: float 6.5s infinite ease-in-out;
+            left: 60%;
+            animation-delay: 2.5s;
+        }
+
+        .floating:nth-child(7) {
+            animation: float 8.5s infinite ease-in-out;
+            left: 70%;
+            animation-delay: 1s;
+        }
+
+        .floating:nth-child(8) {
+            animation: float 7.5s infinite ease-in-out;
+            left: 80%;
+            animation-delay: 2s;
+        }
+
+        .floating:nth-child(9) {
+            animation: float 9.5s infinite ease-in-out;
+            left: 90%;
+            animation-delay: 0.5s;
+        }
+
+        .floating:nth-child(10) {
+            animation: float 6.8s infinite ease-in-out;
+            left: 15%;
+            animation-delay: 3s;
+        }
+    </style>
+</head>
+<body>
+    <div class="floating">🎈</div>
+    <div class="floating">❤️</div>
+    <div class="floating">💋</div>
+    <div class="floating">🎈</div>
+    <div class="floating">❤️</div>
+    <div class="floating">💋</div>
+    <div class="floating">🎈</div>
+    <div class="floating">❤️</div>
+    <div class="floating">💋</div>
+    <div class="floating">🎈</div>
+
+    <div class="container">
+        <h1>Sorry Darling ❤️</h1>
+        
+        <div class="message">
+            I know I've made some mistakes, and I'm truly sorry for hurting you.
+        </div>
+
+        <div class="note">
+            <p>My dearest,</p>
+            <p style="margin-top: 15px;">
+                I want you to know that every moment without your smile feels incomplete. 
+                I'm sorry for the times I've let you down and for not being as thoughtful as I should be. 
+                You deserve nothing but the best, and I promise to do better for us.
+            </p>
+            <p style="margin-top: 15px;">
+                Thank you for being patient with me and giving me another chance. 
+                Your forgiveness means the world to me, and I'm committed to making things right.
+            </p>
+            <p style="margin-top: 15px;">
+                With all my love,<br>
+                <strong>Always yours 💕</strong>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
